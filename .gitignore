@@ -1,0 +1,22 @@
+# data (keep repo light)
+data/raw/
+data/processed/
+data/cache/
+
+# models + big artifacts
+results/models/
+results/enrichment/
+results/figures/
+
+# allow small tables for reproducibility
+!results/tables/
+!results/tables/*.csv
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+.vscode/
