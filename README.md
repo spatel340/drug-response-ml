@@ -1,6 +1,3 @@
-Below is a **proper, portfolio-ready README.md** you can paste in as-is. It’s written to read well to recruiters *and* to a technical reviewer, and it emphasizes: **scale, reproducibility, disk/memory safety, interpretability, and biological framing**.
-
-````markdown
 # Drug Response Prediction with PRISM Repurposing + DepMap Expression (Large-Scale, Interpretable ML)
 
 This project builds an end-to-end, reproducible machine learning pipeline to **predict drug response in cancer cell lines** using:
